@@ -1,0 +1,13 @@
+managed implementation in class zbp_i_billdocstatus unique;
+strict ( 2 );
+
+define behavior for ZI_BillDocStatus //alias <alias_name>
+persistent table zbilldoc_status
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+
+}

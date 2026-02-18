@@ -1,0 +1,4 @@
+@EndUserText.label: 'ZSD_TATAMOTORS_INT'
+define service ZSD_TATAMOTORS_INT_SER {
+  expose ZSD_INVOICENO_API2 as tatamotors_int;
+}

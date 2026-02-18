@@ -1,0 +1,6 @@
+@EndUserText.label: 'Billing Document Status ServiceDef'
+define service ZSD_BillDocStatus {
+  expose ZI_BillDocStatus     as postStatus;
+  expose ZI_BillDocWithStatus as getListReport;
+  expose ZSD_INVOICENO_API2   as getTataMotorsData;
+}
